@@ -1,4 +1,5 @@
-
+import java.util.Date;
+import java.util.List;
 
 /**
  * @author pc
@@ -7,35 +8,60 @@
  */
 public class Member extends Person {
 
-	private MemberType memberType;
-	private Date membershipStart;
-	private Date membershipExpiry;
-	public Class5 m_Class5;
-	public Class6 m_Class6;
-	public BorrowRecord m_BorrowRecord;
-	public Reservation m_Reservation;
-	public Notification m_Notification;
+  private MemberType memberType;
+  private Date membershipStart;
+  private Date membershipExpiry;
+  public BorrowRecord m_BorrowRecord;
+  public Reservation m_Reservation;
+  public Notification m_Notification;
 
-	public Member(){
+  public Member(){
+  }
 
-	}
+  public Member(MemberType memberType, Date membershipStart, Date membershipExpiry){
+    this.memberType = memberType;
+    this.membershipStart = membershipStart;
+    this.membershipExpiry = membershipExpiry;
+  }
 
-	public void finalize() throws Throwable {
-		super.finalize();
-	}
-	public void registerMember(){
+  public MemberType getMemberType(){
+    return memberType;
+  }
 
-	}
+  public void setMemberType(MemberType memberType){
+    this.memberType = memberType;
+  }
 
-	public void updateProfile(){
+  public Date getMembershipStart(){
+    return membershipStart;
+  }
 
-	}
+  public void setMembershipStart(Date membershipStart){
+    this.membershipStart = membershipStart;
+  }
 
-	public void renewMembership(){
+  public Date getMembershipExpiry(){
+    return membershipExpiry;
+  }
 
-	}
+  public void setMembershipExpiry(Date membershipExpiry){
+    this.membershipExpiry = membershipExpiry;
+  }
 
-	public List getBorrowHistory(){
-		return null;
-	}
+  public void finalize() throws Throwable {
+    super.finalize();
+  }
+
+  public void registerMember(){
+  }
+
+  public void updateProfile(){
+  }
+
+  public void renewMembership(){
+  }
+
+  public List getBorrowHistory(){
+    return null;
+  }
 }//end Member
