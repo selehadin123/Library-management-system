@@ -10,7 +10,7 @@ public class Book {
   private String title;
   private String author;
   private String publisher;
-  private int publishYear;
+  private Int publishYear;
   public BookCopy m_BookCopy;
   public BorrowRecord m_BorrowRecord;
 
@@ -47,7 +47,7 @@ public class Book {
   public void finalize() throws Throwable {
   }
 
-  public int getAvailability(){
+  public Int getAvailability(){
     return 0;
   }
 
