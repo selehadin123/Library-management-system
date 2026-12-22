@@ -1,9 +1,15 @@
 
 
 /**
+<<<<<<< HEAD
  * @author hp
  * @version 1.0
  * @created 20-Dec-2026 10:43:02 PM
+=======
+ * @author pc
+ * @version 1.0
+ * @created 20-Dec-2026 1:46:03 PM
+>>>>>>> a8e3c76810becbe4802bf2453958e963a689c2b0
  */
 public class Member extends Person {
 
@@ -38,4 +44,8 @@ public class Member extends Person {
 	public List getBorrowHistory(){
 		return null;
 	}
+<<<<<<< HEAD
 }//end Member
+=======
+}//end Member
+>>>>>>> a8e3c76810becbe4802bf2453958e963a689c2b0
